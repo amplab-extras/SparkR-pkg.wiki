@@ -15,7 +15,7 @@ SparkR's dependencies by running the following commands on the command line
 
     wget http://cran.cnr.berkeley.edu/src/contrib/rJava_0.9-6.tar.gz
     /root/spark-ec2/copy-dir rJava_0.9-6.tar.gz
-    R CMD INSTALL ~/rJava_0.9.6-tar.gz
+    tar xvzf rJava_0.9-6.tar.gz && R CMD INSTALL rJava
     /root/spark/sbin/slaves.sh R CMD INSTALL ~/rJava_0.9-6.tar.gz
 
 ### Install SparkR
