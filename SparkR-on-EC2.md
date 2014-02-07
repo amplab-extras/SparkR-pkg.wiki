@@ -34,9 +34,9 @@ Finally to launch SparkR and connect to the Spark EC2 cluster, we run
 
     MASTER=spark://<master_hostname>:7077 ./sparkR
 
-where `<master_hostname>` can be queried using Spark's EC2 script as follows:
+where `<master_hostname>` can be queried using:
 
-    ./spark-ec2 -i <key_pair_file> -k <key_pair_name> get-master <ec2_cluster_name>
+    cat /root/spark-ec2/cluster-url
 
 You can check if you are using the EC2 cluster using Spark's Web UI at 
 `http://<master_hostname>:8080`.
