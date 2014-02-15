@@ -49,6 +49,6 @@ cd /root/SparkR-pkg
 SPARK_MEM=6g ./sparkR examples/linear_solver_mnist.R `cat ~/spark-ec2/cluster-url`
 ```
 
-If you are using an instance type that has more memory, you can set a larger executor memory size in the last command.
+If you are using an instance type that has more memory, you can set a larger executor memory size in the last command. The above should work for `m1.large` with one slave.
 
 You can now monitor the job progress using Spark's web UI, at `http://<master_hostname>:4040`.
