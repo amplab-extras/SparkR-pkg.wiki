@@ -13,6 +13,7 @@ Next login to the EC2 cluster by running
 `./spark-ec2 -k <keypair> -i <key-file> login <cluster-name>`. We'll first install
 SparkR's dependencies by running the following commands on the command line
 
+    cd /root
     wget http://cran.cnr.berkeley.edu/src/contrib/rJava_0.9-6.tar.gz
     /root/spark-ec2/copy-dir rJava_0.9-6.tar.gz
     tar xvzf rJava_0.9-6.tar.gz && R CMD INSTALL rJava
