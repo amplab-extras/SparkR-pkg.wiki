@@ -9,11 +9,11 @@ The solver program uses the popular R package, `Matrix`. To make sure it is
 available, do the following:
 ```
 cd /root
-wget http://cran.cnr.berkeley.edu/src/contrib/Matrix_1.1-2.tar.gz
-tar xvzf Matrix_1.1-2.tar.gz
+wget http://cran.cnr.berkeley.edu/src/contrib/Matrix_1.1-2-2.tar.gz
+tar xvzf Matrix_1.1-2-2.tar.gz
 R CMD INSTALL Matrix
-/root/spark-ec2/copy-dir Matrix_1.1-2.tar.gz
-/root/spark/sbin/slaves.sh R CMD INSTALL ~/Matrix_1.1-2.tar.gz
+/root/spark-ec2/copy-dir Matrix_1.1-2-2.tar.gz
+/root/spark/sbin/slaves.sh R CMD INSTALL ~/Matrix_1.1-2-2.tar.gz
 ```
 
 ## Getting the MNIST training and test data sets
