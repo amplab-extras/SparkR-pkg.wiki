@@ -92,13 +92,17 @@ git config --global credential.helper 'cache --timeout=3600'
 ![Figure 6](http://adventures.putler.org/img/shot_1_6.png "Figure 6")
 #### Figure 6
 
-- The final step of the process is to "clone" (create a local copy on the VM) and build SparkR from your forked version of the repository. The terminal commands below will allow you to do this (you will need to replace `<your GitHub user ID>` with your actual ID).
+- The nextstep of the process is to "clone" (create a local copy on the VM) and build SparkR from your forked version of the repository. The terminal commands below will allow you to do this (you will need to replace `<your GitHub user ID>` with your actual ID).
 ~~~~~
 git clone https://github.com/<your GitHub user ID>/SparkR-pkg
 cd SparkR-pkg
 SPARK_HADOOP_VERSION=2.5.0-mr1-cdh5.2.0 ./install-dev.sh
 ~~~~~
-- At this point you hopefully have a successful build of SparkR, which you can begin to explore by bringing up the SparkR console (shown in Figure 5) via the command:
+- We need to properly connect Java and R together at this point, which is accomplished with the command
+~~~~~
+sudo -E R CMD javareconf
+~~~~~
+- At this point you hopefully have a successful build of SparkR, which you can begin to explore by bringing up the SparkR console (shown in Figure 7) via the command:
 ~~~~~
 ./sparkR
 ~~~~~
