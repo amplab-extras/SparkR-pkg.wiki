@@ -18,12 +18,14 @@ The first thing that needs to be done is to prepare the VM. If you are familiar 
 ![Figure 2](http://adventures.putler.org/img/shot_1_2.png "Figure 2")
 #### Figure 2
 
+- One important benefit to sync the VM's Guest Additions to the version of VirtualBox you are using is that you can take advantage of a shared, bidirectional clipboard that will enable you to copy and paste between your machine and the VM. One immediate benefit is you will be able to copy commands from these instructions and paste them into a terminal window on the VM. To enable the bidirectional clipboard, use VirtualBox's pull-down menu option __Devices > Shared Clipboard > Bidirectional__. You can also enable bidirectional drag and drop via the Drag'n'Drop options of the __Devices__ menu.
 - At this point you will want to shutdown the VM using VirtualBox's pull-down menu option __Machine > ACPI Shutdown__ (illustrated in Figure 3).
 
 ![Figure 3](http://adventures.putler.org/img/shot_1_3.png "Figure 3")
 #### Figure 3
 
 - After the VM has shutdown, you need to alter the VM in VirtualBox, both to give it the resources that will likely be needed for SparkR development, and to enable the VM to directly connect to the Internet. One potential issue here is we are increasing the VM's RAM from 4 GB to 6 GB. As a result, your computer should have at least 8 GB of memory, and preferably more, since VirtualBox will immediately grab 6 GB of memory from your computer when the VM is launched. The steps needed to prepare the VM are:
+	+ Click on the cloudera-quickstart-vm-5.2.0-0-virtualbox icon to highlight the VM.
 	+ Under __System > Motherboard__ increase the base memory to 6144 MB.
 	+ Under __System > Processor__ increase the processor(s) from 1 to 2 CPUs.
 	+ If you will want to access this VM from other machines within you local area network, then under __Network > Adapter 1__ change the "Attached Adapter" to "Bridged Adapter".
