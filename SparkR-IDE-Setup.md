@@ -1,1 +1,0 @@
-SparkR IDE Setup
