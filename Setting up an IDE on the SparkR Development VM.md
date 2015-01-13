@@ -21,6 +21,6 @@ By importing SparkR through the IDE session, you'll be able to initialize a Spar
 
 [Rstudio]: http://www.rstudio.com/
 
-[shell script]: https://raw.githubusercontent.com/cafreeman/SparkR-pkg/master/Spark_IDE_Setup.sh
+[shell script]: https://raw.githubusercontent.com/amplab-extras/SparkR-pkg/master/SparkR_IDE_Setup.sh
 
 [SparkR Development VM]: http://adventures.putler.org/blog/2014/12/08/Setting-Up-a-Virtual-Machine-with-SparkR/
