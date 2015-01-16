@@ -3,9 +3,9 @@ While the SparkR shell is great for testing and interactive analysis, you may fi
 To make things easier, I've written a small [shell script] that will handle all of this for you (assuming you're working with the Development VM).  To run the shell script, simply execute the following code from the VM's default command line:
 
 ```sh
-> wget https://raw.githubusercontent.com/amplab-extras/SparkR-pkg/master/SparkR_IDE_Setup.sh
+wget https://raw.githubusercontent.com/amplab-extras/SparkR-pkg/master/SparkR_IDE_Setup.sh
 
-> sh Spark_IDE_Setup.sh
+sh SparkR_IDE_Setup.sh
 ```
 
 This shell script will download and install Rstudio and also configure R to include SparkR in the list of importable packages by default.
