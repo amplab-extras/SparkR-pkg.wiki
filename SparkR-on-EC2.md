@@ -27,7 +27,10 @@ Now we are ready to install SparkR on EC2 cluster. To do that you can run:
     git clone https://github.com/amplab-extras/SparkR-pkg.git
     cd SparkR-pkg
     ./install-dev.sh
+    cp -a /root/SparkR-pkg/lib/SparkR /usr/share/R/library/
     /root/spark-ec2/copy-dir /root/SparkR-pkg
+    /root/spark/sbin/slaves.sh cp -a /root/SparkR-pkg/lib/SparkR /usr/share/R/library/
+
 
 ### Launch SparkR
 
@@ -41,3 +44,7 @@ where `<master_hostname>` can be queried using:
 
 You can check if you are using the EC2 cluster using Spark's Web UI at 
 `http://<master_hostname>:8080`.
+
+### Troubleshooting
+
+If you experience connectivity problems, first check to make sure that port 7077 on your master node is open to the machine where you are running R.  Then, consider the troubleshooting steps here:  http://stackoverflow.com/questions/27039954/intermittent-timeout-exception-using-spark
