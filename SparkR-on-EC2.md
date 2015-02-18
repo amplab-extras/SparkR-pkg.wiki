@@ -10,27 +10,20 @@ work correctly.
 ### Installing dependencies
 
 Next login to the EC2 cluster by running
-`./spark-ec2 -k <keypair> -i <key-file> login <cluster-name>`. We'll first install
-SparkR's dependencies by running the following commands on the command line
-
-    cd /root
-    wget http://cran.cnr.berkeley.edu/src/contrib/rJava_0.9-6.tar.gz
-    /root/spark-ec2/copy-dir rJava_0.9-6.tar.gz
-    tar xvzf rJava_0.9-6.tar.gz && R CMD INSTALL rJava
-    /root/spark/sbin/slaves.sh R CMD INSTALL ~/rJava_0.9-6.tar.gz
-
+`./spark-ec2 -k <keypair> -i <key-file> login <cluster-name>`. 
 ### Install SparkR
 
-Now we are ready to install SparkR on EC2 cluster. To do that you can run:
+Now we are ready to install SparkR on EC2 cluster. To do this we need to build SparkR with the same
+Spark version that is running on the cluster. (You can find this by running `cat /root/spark/RELEASE`).
+To install SparkR on all your machines you can run:
 
     cd /root
     git clone https://github.com/amplab-extras/SparkR-pkg.git
     cd SparkR-pkg
-    ./install-dev.sh
+    SPARK_VERSION=1.2.1 ./install-dev.sh
     cp -a /root/SparkR-pkg/lib/SparkR /usr/share/R/library/
     /root/spark-ec2/copy-dir /root/SparkR-pkg
     /root/spark/sbin/slaves.sh cp -a /root/SparkR-pkg/lib/SparkR /usr/share/R/library/
-
 
 ### Launch SparkR
 
